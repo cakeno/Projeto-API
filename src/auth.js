@@ -1,7 +1,7 @@
-$(document).ready(function () {
+$(function () {
   // $('[data-toggle="tooltip"]').tooltip()
 
-  $('#sign-in-btn').click(function (event) {
+  $('#sign-in-btn').on('click', function (event) {
       event.preventDefault();
 
       let email = $('#email-input').val();
@@ -21,7 +21,7 @@ $(document).ready(function () {
   });
 
 
-  $('#sign-up-btn').click(function (event) {
+  $('#sign-up-btn').on('click', function (event) {
       event.preventDefault();
 
       let email = $('#email-input-up').val();
