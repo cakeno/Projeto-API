@@ -20,8 +20,8 @@ window.fbAsyncInit = function () {
   fjs.parentNode.insertBefore(js, fjs);
 }(document, 'script', 'facebook-jssdk'));
 
-$(document).ready(function () {
-  $('#signin-facebook-btn').click(function (event) {
+$(function () {
+  $('#signin-facebook-btn').on('click', function (event) {
     event.preventDefault();
     let provider = new firebase.auth.FacebookAuthProvider();
 
